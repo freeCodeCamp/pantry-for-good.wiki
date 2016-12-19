@@ -1,3 +1,5 @@
 Welcome to the Foodbank App wiki!
 
-We have a user's guide and a [developer's guide](developer's guide).
+If you are planning to use our software to run your foodbank, check out [User's Guide](user-guide).
+
+If you would like to contribute to development of new features, we have a [Developer's Guide](developer-guide).
