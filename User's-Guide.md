@@ -25,4 +25,9 @@ If you plan to have any of your clients, volunteers, and donors register with th
 Clients
 -------
 
-When your clients navigate to your website, they have the opportunity to create a client account.
+When your clients navigate to your website, they have the opportunity to create a client account and submit an intake form. As an admin, you will receive an email notification when they do so. By navigating to "Client Database", you can see a list of registered clients.
+
+Initially a client's status is set to "Pending". By clicking on the "View" button you can see the client's information, including his answers to the intake questionnaire. Below the client's information, there are buttons to change his status. By clicking on "Accept" or "Reject", the client's status will change to "Accepted" or "Rejected", and he will receive an acceptance or rejection letter by email.
+
+Donors
+------
