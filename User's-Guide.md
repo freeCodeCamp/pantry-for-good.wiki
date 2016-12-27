@@ -21,3 +21,8 @@ Your Foodbank Web Application comes with a pre-provisioned admin account, regist
 Next, click on "App Settings" on the menu to the left and change to default information to match the details of your food bank.
 
 If you plan to have any of your clients, volunteers, and donors register with the app, click on the "Questionnaire Editor" tab and examine the default questionnaires. (get Marco to write about this?)
+
+Clients
+-------
+
+When your clients navigate to your website, they have the opportunity to create a client account.
