@@ -40,7 +40,7 @@ Questionnaires use a four column layout. Fields can be positioned by entering _R
 ###Field types
 _Text_, _Textarea_ and _Date_ are standard HTML fields.
 
-_Radio Buttons_ and _Checkboxes_ are standard HTML fields that get their options from Choices in the field definition.
+_Radio Buttons_ and _Checkboxes_ are standard HTML fields that get their options from _Choices_ in the field definition.
 
 _Table Fields_ are defined by entering a table description in the Label. The parser expects the following format: 
       `ROWS: [ list of row labels separated by semicolons ] COLUMNS: [list of column labels separated by semicolons, first label will be used as table title ]`
