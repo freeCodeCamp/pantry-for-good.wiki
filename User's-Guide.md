@@ -32,12 +32,12 @@ Initially a client's status is set to "Pending". By clicking on the "View" butto
 Donors
 ------
 
-#Simple Questionnaire Editor
+##Simple Questionnaire Editor
 The questionnaire editor allows for flexibility in capturing information on food bank clients, donors and volunteers. For each questionnaire, an unlimited number of sections can be created. For each section, an unlimited number of fields can be created. Some fields are required by the logic of the application and thus are restricted; their assignment to a section and position in the section as well as their label can be changed, but the field name and type is fixed and they cannot be deleted.
 
 Questionnaires use a four column layout. Fields can be positioned by entering _Row_ and _Column_ information. They span one column by default, but this behaviour can be changed by entering a _Span_ value. Validation is limited at this point; it is possible to enter confusing values such as a _Column_ of 3 and a _Span_ of 4.
 
-##Field types
+###Field types
 _Text_, _Textarea_ and _Date_ are standard HTML fields.
 
 _Radio Buttons_ and _Checkboxes_ are standard HTML fields that get their options from Choices in the field definition.
