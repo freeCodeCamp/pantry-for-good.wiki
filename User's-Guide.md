@@ -35,14 +35,14 @@ Donors
 #Simple Questionnaire Editor
 The questionnaire editor allows for flexibility in capturing information on food bank clients, donors and volunteers. For each questionnaire, an unlimited number of sections can be created. For each section, an unlimited number of fields can be created. Some fields are required by the logic of the application and thus are restricted; their assignment to a section and position in the section as well as their label can be changed, but the field name and type is fixed and they cannot be deleted.
 
-Questionnaires use a four column layout. Fields can be positioned by entering Row and Column information. They span one column by default, but this behaviour can be changed by entering a Span value. Validation is limited at this point; it is possible to enter confusing values such as a Column of 3 and a Span of 4.
+Questionnaires use a four column layout. Fields can be positioned by entering _Row_ and _Column_ information. They span one column by default, but this behaviour can be changed by entering a _Span_ value. Validation is limited at this point; it is possible to enter confusing values such as a _Column_ of 3 and a _Span_ of 4.
 
 ##Field types
 _Text_, _Textarea_ and _Date_ are standard HTML fields.
 
 _Radio Buttons_ and _Checkboxes_ are standard HTML fields that get their options from Choices in the field definition.
 
-Table Fields are defined by entering a table description in the Label. The parser expects the following format: 
+_Table Fields_ are defined by entering a table description in the Label. The parser expects the following format: 
       `ROWS: [ list of row labels separated by semicolons ] COLUMNS: [list of column labels separated by semicolons, first label will be used as table title ]`
 
-Column labels for table fields cannot contain whitespace or punctuation, since they are used as object keys. Rows and Columns can be changed even after a table has been used for a questionnaire. New rows and columns are added and initialised to zero, and deleted rows and columns are removed. Corresponding data is deleted when a questionnaire containing data for removed rows or columns is updated.
+Column labels for table fields cannot contain whitespace or punctuation, since they are used as object keys. Rows and columns can be changed even after a table has been used for a questionnaire. New rows and columns are added and initialised to zero, and deleted rows and columns are removed. Corresponding data is deleted when a questionnaire containing data for removed rows or columns is updated.
