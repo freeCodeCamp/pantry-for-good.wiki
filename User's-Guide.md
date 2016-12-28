@@ -32,6 +32,8 @@ Initially a client's status is set to "Pending". By clicking on the "View" butto
 Donors
 ------
 
+To add a donor to the system, logout from your admin account and create an account for the donor. To add a donation from that donor, log back in to your admin account and navigate to "Donor Database and Tax Receipts". Click on "View" under actions and select "Add Donation" in the upper right hand corner. To send a tax receipt to the donor, click on the "View" action for a donation and select "Send Email".
+
 ##Simple Questionnaire Editor
 The questionnaire editor allows for flexibility in capturing information on food bank clients, donors and volunteers. For each questionnaire, an unlimited number of sections can be created. For each section, an unlimited number of fields can be created. Some fields are required by the logic of the application and thus are restricted; their assignment to a section and position in the section as well as their label can be changed, but the field name and type is fixed and they cannot be deleted.
 
