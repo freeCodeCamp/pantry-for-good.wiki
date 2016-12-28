@@ -40,9 +40,9 @@ Questionnaires use a four column layout. Fields can be positioned by entering Ro
 ##Field types
 _Text_, _Textarea_ and _Date_ are standard HTML fields.
 
-Radio Buttons and Checkboxes are standard HTML fields that get their options from Choices in the field definition.
+_Radio Buttons_ and _Checkboxes_ are standard HTML fields that get their options from Choices in the field definition.
 
 Table Fields are defined by entering a table description in the Label. The parser expects the following format: 
-    ROWS: [ list of row labels separated by semicolons ] COLUMNS: [list of column labels separated by semicolons, first label will be used as table title ]
+      `ROWS: [ list of row labels separated by semicolons ] COLUMNS: [list of column labels separated by semicolons, first label will be used as table title ]`
 
 Column labels for table fields cannot contain whitespace or punctuation, since they are used as object keys. Rows and Columns can be changed even after a table has been used for a questionnaire. New rows and columns are added and initialised to zero, and deleted rows and columns are removed. Corresponding data is deleted when a questionnaire containing data for removed rows or columns is updated.
