@@ -1,3 +1,5 @@
+**NOTE This guide is outdated and no longer applies since the project has switched from angular to React in May 2017**
+
 The project uses an older version of [MEAN.JS](https://meanjs.org/) as its framework. (MEAN is an acronym for MongoDB, Express, Angular, and Node, but MEAN.JS is a concrete framework designed around those four tools.)
 
 We use Angular version one, and the control panel uses the [AdminLTE](https://almsaeedstudio.com/) framework. The application is designed to be deployed to [Heroku.com](http://www.heroku.com), using the heroku addons [mLab](http://www.mLab.com) for database storage and [SendGrid](http://www.sendgrid.com) for e-mail delivery. The Google Maps API is used to assign drivers to delivery routes.
