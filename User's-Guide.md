@@ -16,7 +16,7 @@ For food banks which deliver directly to their clients, it also features:
 Getting Started
 ---------------
 
-Your Foodbank Web Application comes with a pre-provisioned admin account, registered under the name "Johnny Admin". Login with username `admin` and password `password`. The first thing you will want to do is to change the admin password to something more secure. In the upper right hand corner, click on "Johnny Admin" and choose "Change Password" from the dropdown menu. Enter a new password of at least seven characters in length. To change other details of the default admin user, select "Change Profile" from the same dropdown menu.
+Your Foodbank Web Application comes with a pre-provisioned admin account, registered under the name "Johnny Admin". Login with username `admin@example.com` and password `password`. The first thing you will want to do is to change the admin password to something more secure. In the upper right hand corner, click on "Johnny Admin" and choose "Change Password" from the dropdown menu. Enter a new password of at least seven characters in length. To change other details of the default admin user, select "Change Profile" from the same dropdown menu.
 
 Next, click on "App Settings" on the menu to the left and change to default information to match the details of your food bank.
 
