@@ -1,43 +1,71 @@
-**NOTE This guide is outdated and no longer applies since the project has switched from angular to React in May 2017**
+## Introduction
+The project is based on React, Redux and Bootstrap/AdminLTE for the client and Express and Mongoose for the server. It's build with gulp, webpack, babel. The root folder contains mostly:
 
-The project uses an older version of [MEAN.JS](https://meanjs.org/) as its framework. (MEAN is an acronym for MongoDB, Express, Angular, and Node, but MEAN.JS is a concrete framework designed around those four tools.)
+- `app.json` heroku configuration
+- `assets/` is copied to the public client folder during build. Contains images and robots.txt
+- `.babelrc` server babel configuration
+- `client/` the client js
+- `common/` js required by the client and server
+- `dist/` the build target
+- `gulpfile.js` gulpfile for building client, common and server and running webpack-dev-server and nodemon for development
+- `server/` the server js
+- `webpack.config.js` common webpack configuration, merged with webpack-merge into the env specific configurations
 
-We use Angular version one, and the control panel uses the [AdminLTE](https://almsaeedstudio.com/) framework. The application is designed to be deployed to [Heroku.com](http://www.heroku.com), using the heroku addons [mLab](http://www.mLab.com) for database storage and [SendGrid](http://www.sendgrid.com) for e-mail delivery. The Google Maps API is used to assign drivers to delivery routes.
 
-We use Grunt to automate build tasks, passport.js for authentication, mongoose, and Karma for unit-testing.
+## Common
+Code that's required by client and server.
 
-The directory `/app` contains server side code.  
-The directory `/config` contains configuration code loaded during startup, including the express.js initialization.  
-The directory `/public` contains client side code, and is viewable by the user.
+- `constants.js` contains various types, roles and identifiers.
+- `placeholders.js` define the placeholders (like template strings) used in the Quill editor on the client and processing on the server.
+- `schemas.js` are [normalizr](https://github.com/paularmstrong/normalizr) schemas describing the shape of the api data received by the client. They're here so the server can also generate redux actions and send them with socket.io.
+- `validators.js` validate input fields and return any errors.
 
-The project is built around what meanjs.org calls "vertical modules". These modules have both client and server side components. The server side for a module handles the CRUD operations for the particular functionality enabled by the module. It consists of a route file with CRUD endpoints, a controller for those endpoints, and a model file containing a mongoose schema. The client side code contains views, routes, controllers, servcies, and other components used by Angular.js to implement the component's user interface.
+## Server
+An express/socket.io server set up with babel for es6 and async/await.
 
-* core - governs the content seen by the user when first navigating to the page, and contains code for the header and sidebar menus.
-* customer - the foodbank's clients
-* donor
-* driver
-* food - governs the Inventory tab.
-* media - allows the user to upload a custom logo.
-* packing
-* questionnaire
-* schedule
-* settings - allows the admin user to customize the application to his particular foodbank.
-* users - governs all users (donors, drivers, and volunteers).
-* volunteer
+- `index.js` in development, runs the server through babel-register
+- `server.js` sets up mongoose, mongoose plugins, express, passport then starts an http server and binds the express app and socket.io server.
+- `config/` environment specific configuration, the express server, an emailer and passport config
+- `lib/` various middleware, helper functions, mail generation, error definitions and seed data
+-`models/` mongoose models and schemas
+- `routes/`
+Api routes bundled into `routes/api.js` then loaded by express under the `api/` prefix
+Routes with `admin/` prefix require the requesting user to have the admin role.
+Uses [express-promise-router](https://github.com/express-promise-router/express-promise-router) to pass uncaught errors in route handlers to the default error handler. You should almost never need to handle errors.
+- `controllers/` route handlers
 
-The main view is contained in the file `app/views/layout.server.view.html`. This file contains the wrapper code
+## Client
+A react/redux app built with es6 and react babel presets
 
-```
-  <div class="wrapper">
-    <!-- Header, contains the logo -->
-    <header class="main-header" data-ui-view="header"></header>
-    <!-- Sidebar, contains the sidebar navigation -->
-    <aside class="main-sidebar" data-ui-view="sidebar"></aside>
-    <!-- Content, contains the page content-->
-          <div class="content-wrapper" data-ui-view="content"></div>
-          <!-- Footer -->
-    <footer class="main-footer" data-ui-view="footer"></footer>
-  </div>
-```
+- `index.html` the index page used by `html-webpack-plugin`
+- `app.js` the entry point
+- `Application.js` the root component, loads required data and renders the app, loading indicator or an error page
+- `Router.js` the router, renders static content (header, sidebar...) and route specific components
+- `lib/` helpers for roles, interfacing questionnaire fields with redux form
+- `components/` components used in multiple modules
+- `modules/` submodules of the app
+- `store/` the redux store
 
-When the client receives the page, the four elements `main-header`, `main-sidebar`, `content-wrapper`, and `main-footer` are initially empty. The Angular router populates them with appropriate content based on the client's url string. For the root `/` (fetched when the user first navigates to the application), the content is determined by the core module.
+### Components
+- Layout components - `page`, `box`, `login`
+- Form components - `form/FieldGroup` renders a bootstrap field group, `form/RFFieldGroup` wraps a FieldGroup in a redux-form Field component
+- Wrappers - `error/ErrorWrapper` wraps a component with an error message, `LoadingWrapper` wraps a loading indicator, `withConfirmNavigation` is a HOC that takes a 'dirty' prop and shows a dialog if you try to navigate away from the page
+- Questionnaire - render the application forms/views
+- Router - HOC's to wrap router components with access control and a fall-through not found component
+
+### Modules
+A module is a group of components and reducers (if necessary) to render a page.
+
+### modules/core
+Components to render header, footer, sidebar, navbar, page title and a modal dialog. Reducers control the dialog and which menu items to display based on the users roles.
+
+### store/
+- `index.js` sets up the store
+- `reducers.js` create the root reducer from module reducers, redux form and react router
+- `selectors.js` combines all the selectors defined in module reducers for easy querying
+- `entities.js` contains the actual entities received from the api
+- `utils.js` creates actions and a reducer for typical crud operations
+- `middleware/api.js` middleware to simplify making api requests
+
+### Reducers
+Reducers are defined in the same file as related action creators and selectors. Selectors use [recompose](https://github.com/acdlite/recompose) where appropriate.
