@@ -27,7 +27,7 @@ An express/socket.io server set up with babel for es6 and async/await.
 - `server.js` sets up mongoose, mongoose plugins, express, passport then starts an http server and binds the express app and socket.io server.
 - `config/` environment specific configuration, the express server, an emailer and passport config
 - `lib/` various middleware, helper functions, mail generation, error definitions and seed data
--`models/` mongoose models and schemas
+- `models/` mongoose models and schemas
 - `routes/`
 Api routes bundled into `routes/api.js` then loaded by express under the `api/` prefix
 Routes with `admin/` prefix require the requesting user to have the admin role.
@@ -71,7 +71,8 @@ Components to render header, footer, sidebar, navbar, page title and a modal dia
 Reducers are defined in the same file as related action creators and selectors. Selectors use [recompose](https://github.com/acdlite/recompose) where appropriate.
 
 ## Testing
-All tests use mocha, chai, sinon and [babel-plugin-rewire](https://github.com/speedskater/babel-plugin-rewire) - you can 'rewire' variables in the modules scope making it easy to mock dependencies. Unlike webpack inject-loader or, I think, proxyquire, the rewiring is done *after* the module has been loaded eg:
+All tests use mocha, chai, sinon and [babel-plugin-rewire](https://github.com/speedskater/babel-plugin-rewire) - you can 'rewire' variables in the modules scope making it easy to mock dependencies. Unlike webpack inject-loader or, I think, proxyquire, the rewiring is done *after* the module has been loaded so things like this won't work:
+
 component.js
 ```js
 const enhancer = connect(mapStateToProps)
