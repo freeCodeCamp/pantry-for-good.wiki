@@ -69,3 +69,25 @@ Components to render header, footer, sidebar, navbar, page title and a modal dia
 
 ### Reducers
 Reducers are defined in the same file as related action creators and selectors. Selectors use [recompose](https://github.com/acdlite/recompose) where appropriate.
+
+## Testing
+All tests use mocha, chai, sinon and [babel-plugin-rewire](https://github.com/speedskater/babel-plugin-rewire) - you can 'rewire' variables in the modules scope making it easy to mock dependencies. Unlike webpack inject-loader or, I think, proxyquire, the rewiring is done *after* the module has been loaded eg:
+component.js
+```js
+const enhancer = connect(mapStateToProps)
+export default enhancer(Component)
+```
+test.js
+```js
+Component.__Rewire__('connect', connectMock)
+// error about no store because the real connect was 
+// applied to the component when it was imported
+const wrapper = shallow(<Component />)
+```
+### Server
+The server has integration tests in `tests/integration` that use supertest for api calls and helpers in `tests/helpers.js` - `createUserSession(user)` returns an express app with a mocked session where the user is authenticated. This app can be passed to supertest.
+
+The server needs more unit tests for routes and controllers, particularly to ensure that access is restricted properly.
+
+### Client
+The client tests are set up with JSDOM and enzyme. Redux tests are fairly complete, I'm not sure of the need for tests with a mock store when the api middleware is tested. Component tests are pretty limited so far.
