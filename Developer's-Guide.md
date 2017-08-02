@@ -86,15 +86,6 @@ const wrapper = shallow(<Component />)
 // error about no store because the real connect was 
 // already applied to the component when it was imported
 ```
-but getting the enhancer and WrappedComponent and 're-enhancing' after rewiring should work:
-```js
-Component.__Rewire__('connect', connectMock)
-const enhance = Component.__get__('enhance')
-const WrappedComponent = Component.__get__('Component')
-const EnhancedComponent = enhance(WrappedComponent)
-
-const wrapper = shallow(<EnhancedComponent />)
-```
 
 ### Server
 The server has integration tests in `tests/integration` that use supertest for api calls and helpers in `tests/helpers.js` - `createUserSession(user)` returns an express app with a mocked session where the user is authenticated. This app can be passed to supertest.
