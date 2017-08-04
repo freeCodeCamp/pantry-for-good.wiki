@@ -1,5 +1,5 @@
 ## Introduction
-The project is based on React, Redux and Bootstrap/AdminLTE for the client and Express and Mongoose for the server. 
+The project is based on React, [Redux](https://medium.freecodecamp.org/why-redux-makes-sense-to-me-and-how-i-conceptualize-it-c8a3a9db15ca) and Bootstrap/AdminLTE for the client and Express and Mongoose for the server. 
 
 This project is built using the ES6 javascript standard which is a little different than the ES5 standard used in the freeCodeCamp curriculum. If you are not familiar with ES6, check out the [ES6 Intro](https://beta.freecodecamp.com/en/challenges/es6/introduction-to-the-es6-challenges) on the beta freeCodeCamp site in the Javascript Algorithms and Data Structures section.  
 
