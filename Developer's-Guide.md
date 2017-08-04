@@ -1,5 +1,9 @@
 ## Introduction
-The project is based on React, Redux and Bootstrap/AdminLTE for the client and Express and Mongoose for the server. It's build with gulp, webpack, babel. The root folder contains mostly:
+The project is based on React, Redux and Bootstrap/AdminLTE for the client and Express and Mongoose for the server. 
+
+This project is built using the ES6 javascript standard which is a little different than the ES5 standard used in the freeCodeCamp curriculum. If you are not familiar with ES6, check out the [ES6 Intro](https://beta.freecodecamp.com/en/challenges/es6/introduction-to-the-es6-challenges) on the beta freeCodeCamp site in the Javascript Algorithms and Data Structures section.  
+
+This project uses gulp, [webpack](https://medium.freecodecamp.org/webpack-for-the-fast-and-the-furious-bf8d3746adbd), babel as build tools. The root folder contains mostly:
 
 - `app.json` heroku configuration
 - `assets/` is copied to the public client folder during build. Contains images and robots.txt
