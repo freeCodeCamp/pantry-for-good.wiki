@@ -1,4 +1,5 @@
-The client application uses selectors whenever any stored data in redux is needed in a React component.
+# Selectors
+The client application uses selectors whenever any data in the redux store is needed in a React component.
 
 If you are not familiar with redux and specifically how to use its ****mapStateToProps**** function it would be helpful to understand that before attempting to use selectors.
 
@@ -45,7 +46,7 @@ In the export statement for your React component don't forget to wrap the compon
 
 <br><br>
 
-Following is a list of selectors that are defined as of 8/24/2017
+### Following is a list of selectors that are defined as of 8/24/2017
 
 selectors.app.dialog.getDialog
 selectors.app.dialog.isVisible
