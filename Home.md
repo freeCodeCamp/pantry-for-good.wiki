@@ -1,4 +1,4 @@
-Welcome to the Foodbank App wiki!
+Welcome to the **Pantry-for-Good** wiki!
 
 If you are planning to use our software to run your foodbank, check out [User's Guide](user's-guide).
 
