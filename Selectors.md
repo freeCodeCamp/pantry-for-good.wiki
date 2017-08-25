@@ -1,7 +1,7 @@
 # Selectors
 The client application uses selectors whenever any data in the redux store is needed in a React component.
 
-If you are not familiar with redux and specifically how to use its ****mapStateToProps**** function it would be helpful to understand that before attempting to use selectors.
+If you are not familiar with redux and specifically how to use its [mapStateToProps](http://redux.js.org/docs/basics/UsageWithReact.html#implementing-container-components) function it would be helpful to [understand that](https://medium.freecodecamp.org/why-redux-makes-sense-to-me-and-how-i-conceptualize-it-c8a3a9db15ca) before attempting to use selectors.
 
 Selectors are basically just a wrapper used when querying data in the redux store.  Internally they make use of the recompose library.  They are defined in the `createSelectors` methods of the reducer definition files if you are interested in their internal workings.
   
