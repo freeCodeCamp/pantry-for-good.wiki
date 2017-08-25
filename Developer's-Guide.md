@@ -66,13 +66,13 @@ Components to render header, footer, sidebar, navbar, page title and a modal dia
 ### store/
 - `index.js` sets up the store
 - `reducers.js` create the root reducer from module reducers, redux form and react router
-- `selectors.js` combines all the selectors defined in module reducers for easy querying
+- `selectors.js` combines all the selectors defined in module reducers for easy querying. [[more info|selectors]]
 - `entities.js` contains the actual entities received from the api
 - `utils.js` creates actions and a reducer for typical crud operations
 - `middleware/api.js` middleware to simplify making api requests
 
 ### Reducers
-Reducers are defined in the same file as related action creators and selectors. Selectors use [recompose](https://github.com/acdlite/recompose) where appropriate.
+Reducers are defined in the same file as related action creators and [[selectors|selectors]]. Selectors use [recompose](https://github.com/acdlite/recompose) where appropriate.
 
 ## Testing
 All tests use mocha, chai, sinon and [babel-plugin-rewire](https://github.com/speedskater/babel-plugin-rewire) - you can 'rewire' variables in the modules scope making it easy to mock dependencies. Unlike webpack inject-loader or, I think, proxyquire, the rewiring is done *after* the module has been loaded so things like this won't work:
