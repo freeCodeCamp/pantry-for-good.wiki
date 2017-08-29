@@ -3,9 +3,9 @@ The client application uses selectors whenever any data in the redux store is ne
 
 If you are not familiar with redux and specifically how to use its [mapStateToProps](http://redux.js.org/docs/basics/UsageWithReact.html#implementing-container-components) function it would be helpful to [understand that](https://medium.freecodecamp.org/why-redux-makes-sense-to-me-and-how-i-conceptualize-it-c8a3a9db15ca) before attempting to use selectors.
 
-Selectors are basically just a wrapper used when querying data in the redux store.  Internally they make use of the recompose library.  They are defined in the `createSelectors` methods of the reducer definition files if you are interested in their internal workings.
+Selectors are basically just a wrapper used when querying data in the redux store.  Internally they make use of the recompose library.  If you want to look into how they are created, look at the `createSelectors` methods of the reducer definition files.
   
-<br>
+<br><br>
 
 To use selectors first import it from the client/store/selectors.js file.
 
@@ -15,7 +15,7 @@ Note: you may need to include more `../` if the file is located deeper in the fi
 
 <br>
   
-Then add the redux ****mapStateToProps**** function to the file where you define your React component (but don't add the function inside the react component itself). Have that function return an object where the keys are descriptors of your choice and the values are the selectors you want to use.
+Then add the redux ****mapStateToProps**** function to the file where you define your React component. Have that function return an object where the keys are descriptors of your choice and the values are the selectors you want to use.
 
     const mapStateToProps = state => {
       return {
@@ -44,8 +44,6 @@ In the export statement for your React component don't forget to wrap the compon
 `export default connect(mapStateToProps)(MyComponent)`
 
 <br>
-
-### Following is a list of selectors that are defined as of 8/24/2017
 
 | Following is a list of selectors that are defined as of 8/24/2017  | 
 | ------------- |
