@@ -29,14 +29,13 @@ Then add the redux ****mapStateToProps**** function to the file where you define
 
 In your React component you can access the data through the props object using the keys you defined in the mapStateToProps return object.
 
-    class MyComponent extends React.Component {
-      render = () =>
+    const MyComponent = props =>
        <div>
-          <div>{this.props.customers[0]}</div>
-          <div>{this.props.foodItems[0]}</div>
-          <div>{this.props.currentUser}</div>
+          <div>{props.customers[0]}</div>
+          <div>{props.foodItems[0]}</div>
+          <div>{props.currentUser}</div>
         </div>
-    }
+
 
 <br>
 
@@ -44,7 +43,7 @@ In the export statement for your React component don't forget to wrap the compon
 
 `export default connect(mapStateToProps)(MyComponent)`
 
-<br><br>
+<br>
 
 ### Following is a list of selectors that are defined as of 8/24/2017
 
