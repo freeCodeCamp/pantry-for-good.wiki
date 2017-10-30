@@ -1,7 +1,7 @@
 Overview
 --------
 
-Foodbank App has been designed as a comprehensive solution for the data management needs of food banks. It features:
+Pantry for Good has been designed as a comprehensive solution for the data management needs of food banks. It features:
 
 * Donor, client, and volunteer accounts.
 * Detailed inventory management.
@@ -13,12 +13,19 @@ For food banks which deliver directly to their clients, it also features:
 * Automatic packing list and schedule generation.
 * Google Maps integration for driver route assignment.
 
-Getting Started
+Installation
 ---------------
 
-Your Foodbank Web Application comes with a pre-provisioned admin account, registered under the name "Johnny Admin". Login with username `admin@example.com` and password `password`. The first thing you will want to do is to change the admin password to something more secure. In the upper right hand corner, click on "Johnny Admin" and choose "Change Password" from the dropdown menu. Enter a new password of at least seven characters in length. To change other details of the default admin user, select "Change Profile" from the same dropdown menu.
+Have someone familiar with setting up Node.js applications follow the steps in the developer guide to install the application on a server or hosting service.  
 
-Next, click on "App Settings" on the menu to the left and change to default information to match the details of your food bank.
+Initial steps
+---------------
+
+This application has not been tested on mobile devices so it is recommended to use a modern browser on a Windows or Mac computer. Get the URL the application was installed with and go to it with your browser.  Sing In with username `admin@example.com` and password `password`. The first thing you will want to do is to change the admin password to something more secure. In the upper right hand corner, click on "admin user" and choose "Change Password" from the dropdown menu. Enter a new password of at least seven characters in length. To change other details of the default admin user, select "Edit Profile" from the same dropdown menu.
+
+Next, click on "Settings" on the menu in the column on the left side of the page to open links to 4 settings pages to customize your application.
+
+
 
 If you plan to have any of your clients, volunteers, and donors register with the app, click on the "Questionnaire Editor" tab and examine the default questionnaires. (get Marco to write about this?)
 
