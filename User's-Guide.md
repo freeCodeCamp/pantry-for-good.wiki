@@ -25,7 +25,7 @@ This application has not been tested on mobile devices so it is recommended to u
 
 Next, click on "Settings" on the menu in the column on the left side of the page to open links to 4 settings pages to customize your application.
 
-
+1. **General**
 
 If you plan to have any of your clients, volunteers, and donors register with the app, click on the "Questionnaire Editor" tab and examine the default questionnaires. (get Marco to write about this?)
 
