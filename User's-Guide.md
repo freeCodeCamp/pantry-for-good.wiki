@@ -21,7 +21,7 @@ Have someone familiar with setting up Node.js applications follow the steps in t
 Initial steps
 ---------------
 
-This application has not been tested on mobile devices so it is recommended to use a modern browser on a Windows or Mac computer. In your browser go to the URL your application was setup with.  Sing In with username `admin@example.com` and password `password`. The first thing you will want to do is to change the admin password to something more secure. In the upper right hand corner, click on "admin user" and choose "Change Password" from the dropdown menu. Enter a new password of at least eight characters in length. To change other details of the default admin user, select "Edit Profile" from the same dropdown menu.
+This application has not been tested on mobile devices so it is recommended to use a modern browser on a Windows or Mac computer. In your browser go to the URL your application was setup with.  Sign in with username `admin@example.com` and password `password`. The first thing you will want to do is to change the admin password to something more secure. In the upper right hand corner, click on "admin user" and choose "Change Password" from the dropdown menu. Enter a new password of at least eight characters in length. To change other details of the default admin user, select "Edit Profile" from the same dropdown menu.
 
 Next, click on **Settings** in the main navigation menu to open links to 4 settings pages to customize your application.
 
