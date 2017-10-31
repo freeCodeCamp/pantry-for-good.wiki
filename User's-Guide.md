@@ -114,10 +114,10 @@ When logged on as an admin you can click the **Donors** menu item in the main na
 
 
 ## Inventory ##
-To manage your food bank's inventory click the **Inventory** menu item of the main menu in the left column.  All food items must be in a category so initially you must create at least one category. After creating your categories you can click the green **Add to Inventory** button to create food items in your inventory.
+To manage your food bank's inventory click the **Inventory** menu item of the main menu in the left column.  All food items must be in a category, so initially you must create at least one category. After creating your categories you can click the green **Add to Inventory** button to create food items in your inventory.
 
 **Food Scheduling**  
-For each food item you can designate the frequency that it should be packed. Every week, every other week, every 3rd week, etc. This is set on the **Food Schedule** page.  For foods that are less than every week the start date determines which week the cycle starts at.
+For each food item you can designate the frequency that it should be packed. Every week, every other week, every 3rd week, etc. This is set on the **Food Schedule** page.  For foods that are less than often than every week the start date determines which week the cycle starts at.
 
 **Food Packing**  
 Click the **Packing List** menu item to open the page with the food packing data.  The packing list table shows all the active customers who have not had a package packed for them in the last week.  The **Preferred Foods** column shows the foods the customer has indicated as preferred and that are scheduled for this week. To create a new package containing all the foods in the preferred foods column check the checkbox to the left of the customer # and click the **Mark Selected Customers Packed** button.  To create a package where the contents don't exactly match the preferred foods use the blue **Pack** button.  A dialog box will open listing the customer's preferred foods as well as a select box if you want to add a non-preferred food. When packing a package, it's contents will be deducted from the food inventory counts.
@@ -129,6 +129,6 @@ To manage deliveries go to the Deliveries menu items from the main menu.  First 
 
 To view the list of all drivers again click the down chevron icon in the **Drivers** section.
 
-To unassign customers from a driver, select the driver, then uncheck the drivers to unassign and click the green **Assign Selected** button.
+To un-assign customers from a driver, select the driver, then uncheck the drivers to un-assign and click the green **Assign Selected** button.
 
 To see a list of drivers and their routes go the the **Drivers** page in the Delivery section of the main menu.  Stops on the routes can be re-ordered by dragging each stop up or down. Clicking the blue **Route** button will show a route on the map going through all the stops in the order listed.  Clicking the **Optimize** button will cause the application to attempt to determine the order of stops for the most efficient route and re-order the stops for that route. The **Show on Google** will open Google Maps directions for the route.
